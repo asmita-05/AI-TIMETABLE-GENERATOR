@@ -1,0 +1,20 @@
+project/
+│
+├── main.py
+├── src/
+│   ├── scheduler_ortools.py
+│   ├── greedy_scheduler.py
+│   ├── data_handler.py
+│   ├── exporter.py
+│   ├── updater_ai.py
+│   ├── csv_auto_detect.py
+│   ├── timetable_filters.py
+│   ├── validate_and_fix_data.py
+│   └── ...
+│
+└── data/
+    ├── teachers.csv
+    ├── subjects.csv
+    ├── rooms.csv
+    ├── timeslots.csv
+    ├── sections.csv

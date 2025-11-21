@@ -1,0 +1,225 @@
+section_id,section_name,subject_code,subject_name,teacher_id,teacher_name,room_id,slot_id,day,start_time,end_time
+CSE-A,CSE-A,TCS-308,Logic Design & Computer Organization,T012,CO Guru,LAB3,1,Monday,09:00,10:00
+CSE-A,CSE-A,TCS-308,Logic Design & Computer Organization,T012,CO Guru,LAB2,2,Monday,10:00,11:00
+CSE-A,CSE-A,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R101,3,Monday,11:00,12:00
+CSE-A,CSE-A,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R101,4,Monday,12:00,13:00
+CSE-A,CSE-A,TCS-302,Data Structures with C,T010,DS Expert,LAB3,5,Monday,13:00,14:00
+CSE-A,CSE-A,TCS-302,Data Structures with C,T010,DS Expert,R204,6,Monday,14:00,15:00
+CSE-A,CSE-A,TCS-302,Data Structures with C,T010,DS Expert,R103,7,Monday,15:00,16:00
+CSE-A,CSE-A,TCS-302,Data Structures with C,T010,DS Expert,R204,8,Monday,16:00,17:00
+CSE-A,CSE-A,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R101,9,Tuesday,09:00,10:00
+CSE-A,CSE-A,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,LAB1,10,Tuesday,10:00,11:00
+CSE-A,CSE-A,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R101,11,Tuesday,11:00,12:00
+CSE-A,CSE-A,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R202,12,Tuesday,12:00,13:00
+CSE-A,CSE-A,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R105,13,Tuesday,13:00,14:00
+CSE-A,CSE-A,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,LAB3,14,Tuesday,14:00,15:00
+CSE-A,CSE-A,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R205,15,Tuesday,15:00,16:00
+CSE-A,CSE-A,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R105,16,Tuesday,16:00,17:00
+CSE-A,CSE-A,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R203,17,Wednesday,09:00,10:00
+CSE-A,CSE-A,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R101,18,Wednesday,10:00,11:00
+CSE-A,CSE-A,XCS-301,Career Skills,T005,Prof Skills,R205,19,Wednesday,11:00,12:00
+CSE-A,CSE-A,XCS-301,Career Skills,T005,Prof Skills,R101,20,Wednesday,12:00,13:00
+CSE-A,CSE-A,UHV-301,Universal Human Values,T006,Prof Humanities,R101,21,Wednesday,13:00,14:00
+CSE-A,CSE-A,UHV-301,Universal Human Values,T006,Prof Humanities,R101,22,Wednesday,14:00,15:00
+CSE-A,CSE-A,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,23,Wednesday,15:00,16:00
+CSE-A,CSE-A,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,24,Wednesday,16:00,17:00
+CSE-A,CSE-A,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB1,25,Thursday,09:00,10:00
+CSE-A,CSE-A,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB1,26,Thursday,10:00,11:00
+CSE-A,CSE-A,PCS-307,OOPS Lab,T009,Lab Master 3,LAB1,27,Thursday,11:00,12:00
+CSE-A,CSE-A,PCS-307,OOPS Lab,T009,Lab Master 3,LAB3,28,Thursday,12:00,13:00
+CSE-B,CSE-B,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R203,5,Monday,13:00,14:00
+CSE-B,CSE-B,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R102,6,Monday,14:00,15:00
+CSE-B,CSE-B,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R205,7,Monday,15:00,16:00
+CSE-B,CSE-B,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R205,8,Monday,16:00,17:00
+CSE-B,CSE-B,TCS-302,Data Structures with C,T010,DS Expert,R204,1,Monday,09:00,10:00
+CSE-B,CSE-B,TCS-302,Data Structures with C,T010,DS Expert,R204,2,Monday,10:00,11:00
+CSE-B,CSE-B,TCS-302,Data Structures with C,T010,DS Expert,R203,3,Monday,11:00,12:00
+CSE-B,CSE-B,TCS-302,Data Structures with C,T010,DS Expert,R204,4,Monday,12:00,13:00
+CSE-B,CSE-B,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R102,13,Tuesday,13:00,14:00
+CSE-B,CSE-B,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R102,14,Tuesday,14:00,15:00
+CSE-B,CSE-B,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R102,15,Tuesday,15:00,16:00
+CSE-B,CSE-B,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R102,16,Tuesday,16:00,17:00
+CSE-B,CSE-B,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R102,9,Tuesday,09:00,10:00
+CSE-B,CSE-B,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R102,10,Tuesday,10:00,11:00
+CSE-B,CSE-B,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,LAB2,11,Tuesday,11:00,12:00
+CSE-B,CSE-B,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,LAB3,12,Tuesday,12:00,13:00
+CSE-B,CSE-B,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R101,19,Wednesday,11:00,12:00
+CSE-B,CSE-B,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R205,20,Wednesday,12:00,13:00
+CSE-B,CSE-B,XCS-301,Career Skills,T005,Prof Skills,R102,17,Wednesday,09:00,10:00
+CSE-B,CSE-B,XCS-301,Career Skills,T005,Prof Skills,R102,18,Wednesday,10:00,11:00
+CSE-B,CSE-B,UHV-301,Universal Human Values,T006,Prof Humanities,LAB3,23,Wednesday,15:00,16:00
+CSE-B,CSE-B,UHV-301,Universal Human Values,T006,Prof Humanities,R101,24,Wednesday,16:00,17:00
+CSE-B,CSE-B,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,21,Wednesday,13:00,14:00
+CSE-B,CSE-B,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,22,Wednesday,14:00,15:00
+CSE-B,CSE-B,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB2,27,Thursday,11:00,12:00
+CSE-B,CSE-B,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB2,28,Thursday,12:00,13:00
+CSE-B,CSE-B,PCS-307,OOPS Lab,T009,Lab Master 3,LAB2,25,Thursday,09:00,10:00
+CSE-B,CSE-B,PCS-307,OOPS Lab,T009,Lab Master 3,LAB3,26,Thursday,10:00,11:00
+CSE-C,CSE-C,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R203,9,Tuesday,09:00,10:00
+CSE-C,CSE-C,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R204,10,Tuesday,10:00,11:00
+CSE-C,CSE-C,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R203,11,Tuesday,11:00,12:00
+CSE-C,CSE-C,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R103,12,Tuesday,12:00,13:00
+CSE-C,CSE-C,TCS-302,Data Structures with C,T010,DS Expert,R103,13,Tuesday,13:00,14:00
+CSE-C,CSE-C,TCS-302,Data Structures with C,T010,DS Expert,LAB2,14,Tuesday,14:00,15:00
+CSE-C,CSE-C,TCS-302,Data Structures with C,T010,DS Expert,R202,15,Tuesday,15:00,16:00
+CSE-C,CSE-C,TCS-302,Data Structures with C,T010,DS Expert,R202,16,Tuesday,16:00,17:00
+CSE-C,CSE-C,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R103,1,Monday,09:00,10:00
+CSE-C,CSE-C,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R104,2,Monday,10:00,11:00
+CSE-C,CSE-C,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R103,3,Monday,11:00,12:00
+CSE-C,CSE-C,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R103,4,Monday,12:00,13:00
+CSE-C,CSE-C,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R103,5,Monday,13:00,14:00
+CSE-C,CSE-C,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R103,6,Monday,14:00,15:00
+CSE-C,CSE-C,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,LAB3,7,Monday,15:00,16:00
+CSE-C,CSE-C,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R103,8,Monday,16:00,17:00
+CSE-C,CSE-C,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R102,21,Wednesday,13:00,14:00
+CSE-C,CSE-C,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R102,22,Wednesday,14:00,15:00
+CSE-C,CSE-C,XCS-301,Career Skills,T005,Prof Skills,R102,23,Wednesday,15:00,16:00
+CSE-C,CSE-C,XCS-301,Career Skills,T005,Prof Skills,R102,24,Wednesday,16:00,17:00
+CSE-C,CSE-C,UHV-301,Universal Human Values,T006,Prof Humanities,R103,17,Wednesday,09:00,10:00
+CSE-C,CSE-C,UHV-301,Universal Human Values,T006,Prof Humanities,R105,18,Wednesday,10:00,11:00
+CSE-C,CSE-C,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,19,Wednesday,11:00,12:00
+CSE-C,CSE-C,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,20,Wednesday,12:00,13:00
+CSE-C,CSE-C,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB1,29,Thursday,13:00,14:00
+CSE-C,CSE-C,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB1,30,Thursday,14:00,15:00
+CSE-C,CSE-C,PCS-307,OOPS Lab,T009,Lab Master 3,LAB1,31,Thursday,15:00,16:00
+CSE-C,CSE-C,PCS-307,OOPS Lab,T009,Lab Master 3,LAB1,32,Thursday,16:00,17:00
+CSE-D,CSE-D,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,13,Tuesday,13:00,14:00
+CSE-D,CSE-D,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,14,Tuesday,14:00,15:00
+CSE-D,CSE-D,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,15,Tuesday,15:00,16:00
+CSE-D,CSE-D,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R101,16,Tuesday,16:00,17:00
+CSE-D,CSE-D,TCS-302,Data Structures with C,T010,DS Expert,R104,9,Tuesday,09:00,10:00
+CSE-D,CSE-D,TCS-302,Data Structures with C,T010,DS Expert,R104,10,Tuesday,10:00,11:00
+CSE-D,CSE-D,TCS-302,Data Structures with C,T010,DS Expert,R104,11,Tuesday,11:00,12:00
+CSE-D,CSE-D,TCS-302,Data Structures with C,T010,DS Expert,R203,12,Tuesday,12:00,13:00
+CSE-D,CSE-D,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R104,5,Monday,13:00,14:00
+CSE-D,CSE-D,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,LAB2,6,Monday,14:00,15:00
+CSE-D,CSE-D,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R104,7,Monday,15:00,16:00
+CSE-D,CSE-D,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,LAB2,8,Monday,16:00,17:00
+CSE-D,CSE-D,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R104,1,Monday,09:00,10:00
+CSE-D,CSE-D,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R202,2,Monday,10:00,11:00
+CSE-D,CSE-D,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R205,3,Monday,11:00,12:00
+CSE-D,CSE-D,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R104,4,Monday,12:00,13:00
+CSE-D,CSE-D,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R103,23,Wednesday,15:00,16:00
+CSE-D,CSE-D,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R205,24,Wednesday,16:00,17:00
+CSE-D,CSE-D,XCS-301,Career Skills,T005,Prof Skills,R103,21,Wednesday,13:00,14:00
+CSE-D,CSE-D,XCS-301,Career Skills,T005,Prof Skills,R103,22,Wednesday,14:00,15:00
+CSE-D,CSE-D,UHV-301,Universal Human Values,T006,Prof Humanities,R103,19,Wednesday,11:00,12:00
+CSE-D,CSE-D,UHV-301,Universal Human Values,T006,Prof Humanities,R103,20,Wednesday,12:00,13:00
+CSE-D,CSE-D,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB3,17,Wednesday,09:00,10:00
+CSE-D,CSE-D,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,18,Wednesday,10:00,11:00
+CSE-D,CSE-D,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB2,31,Thursday,15:00,16:00
+CSE-D,CSE-D,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB2,32,Thursday,16:00,17:00
+CSE-D,CSE-D,PCS-307,OOPS Lab,T009,Lab Master 3,LAB3,29,Thursday,13:00,14:00
+CSE-D,CSE-D,PCS-307,OOPS Lab,T009,Lab Master 3,LAB2,30,Thursday,14:00,15:00
+CSE-E,CSE-E,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,17,Wednesday,09:00,10:00
+CSE-E,CSE-E,TCS-308,Logic Design & Computer Organization,T012,CO Guru,LAB2,18,Wednesday,10:00,11:00
+CSE-E,CSE-E,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,19,Wednesday,11:00,12:00
+CSE-E,CSE-E,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,20,Wednesday,12:00,13:00
+CSE-E,CSE-E,TCS-302,Data Structures with C,T010,DS Expert,LAB3,21,Wednesday,13:00,14:00
+CSE-E,CSE-E,TCS-302,Data Structures with C,T010,DS Expert,R205,22,Wednesday,14:00,15:00
+CSE-E,CSE-E,TCS-302,Data Structures with C,T010,DS Expert,R104,23,Wednesday,15:00,16:00
+CSE-E,CSE-E,TCS-302,Data Structures with C,T010,DS Expert,R104,24,Wednesday,16:00,17:00
+CSE-E,CSE-E,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R201,25,Thursday,09:00,10:00
+CSE-E,CSE-E,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R205,26,Thursday,10:00,11:00
+CSE-E,CSE-E,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R205,27,Thursday,11:00,12:00
+CSE-E,CSE-E,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R101,28,Thursday,12:00,13:00
+CSE-E,CSE-E,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R101,29,Thursday,13:00,14:00
+CSE-E,CSE-E,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R101,30,Thursday,14:00,15:00
+CSE-E,CSE-E,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R205,31,Thursday,15:00,16:00
+CSE-E,CSE-E,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R201,32,Thursday,16:00,17:00
+CSE-E,CSE-E,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R105,1,Monday,09:00,10:00
+CSE-E,CSE-E,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,LAB3,2,Monday,10:00,11:00
+CSE-E,CSE-E,XCS-301,Career Skills,T005,Prof Skills,R204,3,Monday,11:00,12:00
+CSE-E,CSE-E,XCS-301,Career Skills,T005,Prof Skills,R205,4,Monday,12:00,13:00
+CSE-E,CSE-E,UHV-301,Universal Human Values,T006,Prof Humanities,R105,5,Monday,13:00,14:00
+CSE-E,CSE-E,UHV-301,Universal Human Values,T006,Prof Humanities,R201,6,Monday,14:00,15:00
+CSE-E,CSE-E,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,7,Monday,15:00,16:00
+CSE-E,CSE-E,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB3,8,Monday,16:00,17:00
+CSE-E,CSE-E,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB1,9,Tuesday,09:00,10:00
+CSE-E,CSE-E,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB3,10,Tuesday,10:00,11:00
+CSE-E,CSE-E,PCS-307,OOPS Lab,T009,Lab Master 3,LAB1,11,Tuesday,11:00,12:00
+CSE-E,CSE-E,PCS-307,OOPS Lab,T009,Lab Master 3,LAB2,12,Tuesday,12:00,13:00
+CSE-F,CSE-F,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R105,21,Wednesday,13:00,14:00
+CSE-F,CSE-F,TCS-308,Logic Design & Computer Organization,T012,CO Guru,LAB3,22,Wednesday,14:00,15:00
+CSE-F,CSE-F,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R105,23,Wednesday,15:00,16:00
+CSE-F,CSE-F,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R105,24,Wednesday,16:00,17:00
+CSE-F,CSE-F,TCS-302,Data Structures with C,T010,DS Expert,LAB2,17,Wednesday,09:00,10:00
+CSE-F,CSE-F,TCS-302,Data Structures with C,T010,DS Expert,LAB3,18,Wednesday,10:00,11:00
+CSE-F,CSE-F,TCS-302,Data Structures with C,T010,DS Expert,R105,19,Wednesday,11:00,12:00
+CSE-F,CSE-F,TCS-302,Data Structures with C,T010,DS Expert,R102,20,Wednesday,12:00,13:00
+CSE-F,CSE-F,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R102,29,Thursday,13:00,14:00
+CSE-F,CSE-F,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R102,30,Thursday,14:00,15:00
+CSE-F,CSE-F,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R103,31,Thursday,15:00,16:00
+CSE-F,CSE-F,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R102,32,Thursday,16:00,17:00
+CSE-F,CSE-F,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R102,25,Thursday,09:00,10:00
+CSE-F,CSE-F,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R102,26,Thursday,10:00,11:00
+CSE-F,CSE-F,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R102,27,Thursday,11:00,12:00
+CSE-F,CSE-F,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R102,28,Thursday,12:00,13:00
+CSE-F,CSE-F,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,LAB2,3,Monday,11:00,12:00
+CSE-F,CSE-F,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R201,4,Monday,12:00,13:00
+CSE-F,CSE-F,XCS-301,Career Skills,T005,Prof Skills,R201,1,Monday,09:00,10:00
+CSE-F,CSE-F,XCS-301,Career Skills,T005,Prof Skills,R201,2,Monday,10:00,11:00
+CSE-F,CSE-F,UHV-301,Universal Human Values,T006,Prof Humanities,R105,7,Monday,15:00,16:00
+CSE-F,CSE-F,UHV-301,Universal Human Values,T006,Prof Humanities,R105,8,Monday,16:00,17:00
+CSE-F,CSE-F,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,5,Monday,13:00,14:00
+CSE-F,CSE-F,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,6,Monday,14:00,15:00
+CSE-F,CSE-F,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB3,11,Tuesday,11:00,12:00
+CSE-F,CSE-F,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB1,12,Tuesday,12:00,13:00
+CSE-F,CSE-F,PCS-307,OOPS Lab,T009,Lab Master 3,LAB3,9,Tuesday,09:00,10:00
+CSE-F,CSE-F,PCS-307,OOPS Lab,T009,Lab Master 3,LAB2,10,Tuesday,10:00,11:00
+CSE-G,CSE-G,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R203,25,Thursday,09:00,10:00
+CSE-G,CSE-G,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R101,26,Thursday,10:00,11:00
+CSE-G,CSE-G,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R203,27,Thursday,11:00,12:00
+CSE-G,CSE-G,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R204,28,Thursday,12:00,13:00
+CSE-G,CSE-G,TCS-302,Data Structures with C,T010,DS Expert,R205,29,Thursday,13:00,14:00
+CSE-G,CSE-G,TCS-302,Data Structures with C,T010,DS Expert,R202,30,Thursday,14:00,15:00
+CSE-G,CSE-G,TCS-302,Data Structures with C,T010,DS Expert,R203,31,Thursday,15:00,16:00
+CSE-G,CSE-G,TCS-302,Data Structures with C,T010,DS Expert,R101,32,Thursday,16:00,17:00
+CSE-G,CSE-G,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R204,17,Wednesday,09:00,10:00
+CSE-G,CSE-G,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R201,18,Wednesday,10:00,11:00
+CSE-G,CSE-G,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R201,19,Wednesday,11:00,12:00
+CSE-G,CSE-G,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R201,20,Wednesday,12:00,13:00
+CSE-G,CSE-G,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R204,21,Wednesday,13:00,14:00
+CSE-G,CSE-G,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R201,22,Wednesday,14:00,15:00
+CSE-G,CSE-G,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R201,23,Wednesday,15:00,16:00
+CSE-G,CSE-G,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,LAB3,24,Wednesday,16:00,17:00
+CSE-G,CSE-G,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R201,5,Monday,13:00,14:00
+CSE-G,CSE-G,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R203,6,Monday,14:00,15:00
+CSE-G,CSE-G,XCS-301,Career Skills,T005,Prof Skills,R101,7,Monday,15:00,16:00
+CSE-G,CSE-G,XCS-301,Career Skills,T005,Prof Skills,R104,8,Monday,16:00,17:00
+CSE-G,CSE-G,UHV-301,Universal Human Values,T006,Prof Humanities,LAB2,1,Monday,09:00,10:00
+CSE-G,CSE-G,UHV-301,Universal Human Values,T006,Prof Humanities,R102,2,Monday,10:00,11:00
+CSE-G,CSE-G,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,3,Monday,11:00,12:00
+CSE-G,CSE-G,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,4,Monday,12:00,13:00
+CSE-G,CSE-G,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB1,13,Tuesday,13:00,14:00
+CSE-G,CSE-G,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB1,14,Tuesday,14:00,15:00
+CSE-G,CSE-G,PCS-307,OOPS Lab,T009,Lab Master 3,LAB1,15,Tuesday,15:00,16:00
+CSE-G,CSE-G,PCS-307,OOPS Lab,T009,Lab Master 3,LAB1,16,Tuesday,16:00,17:00
+CSE-H,CSE-H,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R204,29,Thursday,13:00,14:00
+CSE-H,CSE-H,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,30,Thursday,14:00,15:00
+CSE-H,CSE-H,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,31,Thursday,15:00,16:00
+CSE-H,CSE-H,TCS-308,Logic Design & Computer Organization,T012,CO Guru,R104,32,Thursday,16:00,17:00
+CSE-H,CSE-H,TCS-302,Data Structures with C,T010,DS Expert,R104,25,Thursday,09:00,10:00
+CSE-H,CSE-H,TCS-302,Data Structures with C,T010,DS Expert,LAB2,26,Thursday,10:00,11:00
+CSE-H,CSE-H,TCS-302,Data Structures with C,T010,DS Expert,R202,27,Thursday,11:00,12:00
+CSE-H,CSE-H,TCS-302,Data Structures with C,T010,DS Expert,R104,28,Thursday,12:00,13:00
+CSE-H,CSE-H,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R202,21,Wednesday,13:00,14:00
+CSE-H,CSE-H,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R202,22,Wednesday,14:00,15:00
+CSE-H,CSE-H,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R202,23,Wednesday,15:00,16:00
+CSE-H,CSE-H,TCS-307,Object Oriented Programming with C++,T011,OOPS Guru,R202,24,Wednesday,16:00,17:00
+CSE-H,CSE-H,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R202,17,Wednesday,09:00,10:00
+CSE-H,CSE-H,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R205,18,Wednesday,10:00,11:00
+CSE-H,CSE-H,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R202,19,Wednesday,11:00,12:00
+CSE-H,CSE-H,TMA-316,Discrete Structures & Combinatorics,T003,Dr Mathematics,R202,20,Wednesday,12:00,13:00
+CSE-H,CSE-H,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R202,7,Monday,15:00,16:00
+CSE-H,CSE-H,TOC-301,Probability & Statistics (Audit),T004,Prof Statistics,R202,8,Monday,16:00,17:00
+CSE-H,CSE-H,XCS-301,Career Skills,T005,Prof Skills,R202,5,Monday,13:00,14:00
+CSE-H,CSE-H,XCS-301,Career Skills,T005,Prof Skills,R202,6,Monday,14:00,15:00
+CSE-H,CSE-H,UHV-301,Universal Human Values,T006,Prof Humanities,R202,3,Monday,11:00,12:00
+CSE-H,CSE-H,UHV-301,Universal Human Values,T006,Prof Humanities,R202,4,Monday,12:00,13:00
+CSE-H,CSE-H,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,1,Monday,09:00,10:00
+CSE-H,CSE-H,PCS-308,Logic Design Lab,T007,Lab Master 1,LAB1,2,Monday,10:00,11:00
+CSE-H,CSE-H,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB2,15,Tuesday,15:00,16:00
+CSE-H,CSE-H,PCS-302,Data Structures Lab,T008,Lab Master 2,LAB2,16,Tuesday,16:00,17:00
+CSE-H,CSE-H,PCS-307,OOPS Lab,T009,Lab Master 3,LAB2,47,Saturday,15:00,16:00
+CSE-H,CSE-H,PCS-307,OOPS Lab,T009,Lab Master 3,LAB1,48,Saturday,16:00,17:00
